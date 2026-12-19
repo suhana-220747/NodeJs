@@ -24,7 +24,7 @@ start()
 //   return new Promise((resolve, reject) => {
 //     readFile(path, 'utf8', (err, data) => {
 //       if (err) {
-//         reject(err)
+//         reject(err) 
 //       } else {
 //         resolve(data)
 //       }
